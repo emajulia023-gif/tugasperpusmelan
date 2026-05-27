@@ -325,19 +325,19 @@ body{
 
     <div class="book-grid">
         <div class="book-card">
-            <img src="images/book1.jpg">
+            <img src="asset/coverlaut.png">
         </div>
 
         <div class="book-card">
-            <img src="images/book2.jpg">
+            <img src="asset/coverhujann.png">
         </div>
 
         <div class="book-card">
-            <img src="images/book3.jpg">
+            <img src="asset/cover3726.png">
         </div>
 
         <div class="book-card">
-            <img src="images/book4.jpg">
+            <img src="asset/coverdilan.png">
         </div>
     </div>
 
@@ -354,7 +354,7 @@ body{
     <div class="quote-grid">
 
         <div class="quote-card">
-            <img src="images/q1.jpg">
+            <img src="asset/kutipanhujan.png">
 
             <div class="like-section">
                 <i class="fa-regular fa-heart like-btn"></i>
@@ -363,7 +363,7 @@ body{
         </div>
 
         <div class="quote-card">
-            <img src="images/q2.jpg">
+            <img src="asset/kutipandilan.png">
 
             <div class="like-section">
                 <i class="fa-regular fa-heart like-btn"></i>
@@ -372,7 +372,7 @@ body{
         </div>
 
         <div class="quote-card">
-            <img src="images/q3.jpg">
+            <img src="asset/kutipan5cm.png">
 
             <div class="like-section">
                 <i class="fa-regular fa-heart like-btn"></i>
@@ -381,7 +381,7 @@ body{
         </div>
 
         <div class="quote-card">
-            <img src="images/q4.jpg">
+            <img src="asset/kutipanperahu.png">
 
             <div class="like-section">
                 <i class="fa-regular fa-heart like-btn"></i>
